@@ -1,4 +1,4 @@
-Welcome to the pyMuse wiki!
+Bienvenue sur le wiki de pyMuse
 
-### General organization
+### Organisation générale
 * [GIT rules](https://github.com/PolyCortex/pyMuse/wiki/Git-rules)
