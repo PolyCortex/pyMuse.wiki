@@ -20,7 +20,7 @@ One EEG headset we have at PolyCortex is the Muse headset from InteraXon. Using 
  - Open MuseLab application
  - Open a terminal and type `muse-io -h`.
 
-If MuseLab opened and the documentation of muse-io appeared in the terminal, you did a great job! If not, start again.
+If MuseLab opened and the documentation of muse-io appeared in the terminal, **you did a great job!** If not, start again.
 
 ### Starting with pyMuse
 Open SourceTree and Clone the pyMuse repository, with the following link: https://github.com/PolyCortex/pyMuse.git
