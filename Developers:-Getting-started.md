@@ -1,11 +1,11 @@
 Here is a tutorial for getting starting with our developing environment. A few dependencies and software need to be installed before starting to collaborate on the project. All software proposed here have alternatives and are not mandatory.
 
-## Python
+### Python
 
-## Python IDE
+### Python IDE
 
-## Git, GitHub and SourceTree
+### Git, GitHub and SourceTree
 
-## MuseLab
+### MuseLab
 
-## Starting with pyMuse
+### Starting with pyMuse
