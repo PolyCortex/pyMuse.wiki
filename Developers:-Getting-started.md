@@ -19,6 +19,7 @@ Download and install SourceTree from here: https://www.sourcetreeapp.com/. Durin
 One EEG headset we have at PolyCortex is the Muse headset from InteraXon. Using and developing with Muse requires installing their research tools for developers: http://dev.choosemuse.com/research-tools/getting-started. After installation, make sure everything is correctly installed:
  - Open MuseLab application
  - Open a terminal and type `muse-io -h`.
+
 If MuseLab opened and the documentation of muse-io appeared in the terminal, you did a great job! If not, start again.
 
 ### Starting with pyMuse
