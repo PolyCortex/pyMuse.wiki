@@ -5,6 +5,12 @@ First software to install is a proper distribution of Python (http://conda.pydat
 
 For installing Miniconda, follow the instructions here: http://conda.pydata.org/docs/install/quick.html
 
+Make sure Miniconda is correctly installed and is your default python. To check that,
+ - Open a new terminal
+ - type `which python`
+
+The path to Miniconda must be displayed.
+
 ### Python IDE
 PyCharm is an a wonderful Python IDE that will save you lots of time. Download it and install it from here: https://www.jetbrains.com/pycharm/
 
