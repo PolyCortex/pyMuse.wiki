@@ -21,7 +21,7 @@ First thing first, create an account on GitHub (you are already on it but just i
 
 Download and install SourceTree from here: https://www.sourcetreeapp.com/. During installation, you will need to create an Atlassian account and feed SourceTree with your GitHub account. Do not create a new repository now, we will come back to it later.
 
-### MuseLab
+### MuseSDK
 One EEG headset we have at PolyCortex is the Muse headset from InteraXon. Using and developing with Muse requires installing their research tools for developers: http://dev.choosemuse.com/research-tools/getting-started. After installation, make sure everything is correctly installed:
  - Open MuseLab application
  - Open a terminal and type `muse-io -h`.
