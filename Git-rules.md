@@ -1,25 +1,28 @@
-## Branches
-- **master**: Cette branche doit toujours rester stable. Assurez-vous que tout fonctionne au moment de merger dessus. Toujours pusher dessus à partir d'une "pull request". Pour modifier du code, créer une nouvelle branche:
-- Pour un projet: "yourInitials_project". Example: ``bdl_museio``, ``bdl_supercoolanalyses``
-- Pour régler une issue: "issue_XXX". Example: ``issue_10``
+## Branches and commit messages
+For this project, we use Feature branches with Pull Requests for merging into master.
+(Source: https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+
+#### Branch naming conventions
+
+feature/your-branch-name : any work on a feature of the project
+
+bugfix/your-branch-name : any work on a bug of the project
+
+#### Commit messages convention
+
+The commit message must describe explicitly what are your changes. Those changes must address only one specific task.
+
+#### Example
+
+Let's say we want to add an exit button to the interface. We would want to create a new branch from master named like this:
+
+> feature/exit-button
+
+When we commit on that new branch we would like to have specific commit messages. For example, if we change the position position of the exit button to the top-right corner we would have this message:
+
+> "Moved button to top-right corner"
 
 ## Issues
-
-#### Résoudre une issue
-  - Ne jamais la résoudre directement sur Master, sauf s'il s'agit d'un typo ou d'une issue mineure.
-  - Indiquez le numéro de l'issue dans votre commit.
-
-## Commit message
-
-```
-BUG:   - un changement réalisé dans le but de régler un bug, une issue.
-OPT:   - optimization du code, amélioration, etc.
-NEW:   - nouvelle fonctionnalité ajoutée au projet.
-REF:   - réorganisation du code, qui n'a pas d'impact majeur sur son fonctionnement.
-DOC:   - changements relatifs à la documentation du code.
-TEST:  - pour ajouter des tests au développement.
-DEV:   - changements relatifs à du développement en cours, pas encore fini.
-INST:  - une modification sur l'installation de la librairie.
-```
-
-Git doc: http://git-scm.com/documentation
+#### Resolve an Issue
+  - Never work directly on master branch
+  - Write the issue number into your commit message.
